@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-10-23T12:25:13.387787",
+            "datePublished": "2026-12-16T08:21:56.285281",
             "hasPart": [
                 {
                     "@id": "host-or-contamination-removal-on-short-reads.ga"
@@ -84,7 +84,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/host-contamination-removal-short-reads",
-            "version": "0.7"
+            "version": "0.8"
         },
         {
             "@id": "#galaxy",
@@ -170,7 +170,7 @@
             "conformsTo": {
                 "@id": "https://w3id.org/ro/terms/test#PlanemoEngine"
             },
-            "engineVersion": ">=0.75.47"
+            "engineVersion": ">=0.75.48"
         },
         {
             "@id": "https://w3id.org/ro/terms/test#PlanemoEngine",
